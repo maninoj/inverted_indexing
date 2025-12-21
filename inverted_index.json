@@ -1,0 +1,5878 @@
+{
+  "music": {
+    "Music_Genres_and_Trends.txt": [
+      0,
+      28,
+      51,
+      69,
+      94,
+      123,
+      168,
+      177,
+      217,
+      238,
+      256,
+      285,
+      308,
+      340,
+      353,
+      392,
+      394,
+      398,
+      425,
+      444,
+      456,
+      509,
+      514,
+      561,
+      563,
+      596,
+      617,
+      670,
+      672,
+      706,
+      718,
+      720,
+      731,
+      743,
+      775,
+      792,
+      814,
+      816,
+      856,
+      867,
+      899,
+      907,
+      933,
+      943,
+      962
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      27,
+      70,
+      92,
+      150,
+      399,
+      538,
+      880,
+      1040
+    ]
+  },
+  "univers": {
+    "Music_Genres_and_Trends.txt": [
+      3
+    ]
+  },
+  "languag": {
+    "Music_Genres_and_Trends.txt": [
+      4,
+      877
+    ]
+  },
+  "transcend": {
+    "Music_Genres_and_Trends.txt": [
+      6
+    ]
+  },
+  "border": {
+    "Music_Genres_and_Trends.txt": [
+      7
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      340
+    ]
+  },
+  "cultur": {
+    "Music_Genres_and_Trends.txt": [
+      8,
+      17,
+      40,
+      82,
+      203,
+      239,
+      247,
+      263,
+      317,
+      347,
+      350,
+      384,
+      579,
+      609,
+      705,
+      741,
+      807,
+      864,
+      885,
+      911,
+      938
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      334,
+      406,
+      822
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      65,
+      591,
+      602,
+      671,
+      686,
+      742,
+      1060
+    ]
+  },
+  "gener": {
+    "Music_Genres_and_Trends.txt": [
+      10,
+      584
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      81,
+      175,
+      322,
+      462,
+      534,
+      866
+    ]
+  },
+  "reflect": {
+    "Music_Genres_and_Trends.txt": [
+      12,
+      565,
+      613,
+      809,
+      944
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      411
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      440
+    ]
+  },
+  "human": {
+    "Music_Genres_and_Trends.txt": [
+      13,
+      446,
+      945
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      17,
+      60,
+      122,
+      210,
+      368,
+      513,
+      545,
+      587,
+      643,
+      840,
+      844,
+      921,
+      962,
+      1015,
+      1050,
+      1085
+    ]
+  },
+  "emot": {
+    "Music_Genres_and_Trends.txt": [
+      14,
+      400,
+      438,
+      804,
+      946
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      889
+    ]
+  },
+  "creativ": {
+    "Music_Genres_and_Trends.txt": [
+      15,
+      117,
+      262,
+      315,
+      387,
+      501,
+      562,
+      666,
+      714,
+      851,
+      936
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      9,
+      67,
+      123,
+      217,
+      369,
+      380,
+      401,
+      429,
+      503,
+      520,
+      588,
+      618,
+      639,
+      658,
+      767,
+      848,
+      907,
+      943,
+      1003,
+      1016,
+      1024,
+      1105
+    ]
+  },
+  "ident": {
+    "Music_Genres_and_Trends.txt": [
+      18,
+      585
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      549,
+      695
+    ]
+  },
+  "while": {
+    "Music_Genres_and_Trends.txt": [
+      19,
+      206,
+      664
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      168,
+      230,
+      275,
+      320
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      57,
+      227,
+      435,
+      494,
+      517,
+      626,
+      769,
+      945,
+      1052
+    ]
+  },
+  "adapt": {
+    "Music_Genres_and_Trends.txt": [
+      20
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      324,
+      403,
+      798
+    ]
+  },
+  "technolog": {
+    "Music_Genres_and_Trends.txt": [
+      22,
+      119,
+      166,
+      291,
+      571,
+      776,
+      914,
+      937
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      31,
+      61,
+      64,
+      137,
+      148,
+      330,
+      419,
+      540,
+      569,
+      600,
+      702,
+      780,
+      818,
+      843,
+      862
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      14,
+      63,
+      365,
+      445,
+      510,
+      641,
+      775,
+      838,
+      1018,
+      1091
+    ]
+  },
+  "advanc": {
+    "Music_Genres_and_Trends.txt": [
+      23,
+      120
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      601,
+      819
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      362
+    ]
+  },
+  "social": {
+    "Music_Genres_and_Trends.txt": [
+      25,
+      85,
+      403,
+      419,
+      467,
+      581,
+      590,
+      818
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      415,
+      582,
+      691
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      469,
+      589,
+      981,
+      1062
+    ]
+  },
+  "trend": {
+    "Music_Genres_and_Trends.txt": [
+      26,
+      49,
+      176,
+      185,
+      229,
+      341,
+      485,
+      564,
+      752,
+      823,
+      839,
+      918
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      610
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      68,
+      151,
+      299,
+      443,
+      476,
+      726,
+      760,
+      978,
+      1081
+    ]
+  },
+  "contemporari": {
+    "Music_Genres_and_Trends.txt": [
+      27,
+      391,
+      942
+    ]
+  },
+  "encompass": {
+    "Music_Genres_and_Trends.txt": [
+      29
+    ]
+  },
+  "divers": {
+    "Music_Genres_and_Trends.txt": [
+      30,
+      54,
+      174,
+      346,
+      695,
+      865,
+      894
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      608,
+      649,
+      683
+    ]
+  },
+  "genr": {
+    "Music_Genres_and_Trends.txt": [
+      31,
+      56,
+      80,
+      98,
+      211,
+      492,
+      573,
+      876,
+      919
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      110
+    ]
+  },
+  "product": {
+    "Music_Genres_and_Trends.txt": [
+      32,
+      124,
+      515,
+      719,
+      920
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      133,
+      247,
+      1032
+    ]
+  },
+  "techniqu": {
+    "Music_Genres_and_Trends.txt": [
+      33,
+      306,
+      330,
+      521
+    ]
+  },
+  "consumpt": {
+    "Music_Genres_and_Trends.txt": [
+      35,
+      127,
+      204,
+      859
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      241
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      302,
+      743
+    ]
+  },
+  "method": {
+    "Music_Genres_and_Trends.txt": [
+      36,
+      921
+    ]
+  },
+  "provid": {
+    "Music_Genres_and_Trends.txt": [
+      37,
+      152,
+      207,
+      299,
+      749,
+      787
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      72,
+      164,
+      469,
+      652
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      20,
+      127,
+      394
+    ]
+  },
+  "insight": {
+    "Music_Genres_and_Trends.txt": [
+      38,
+      750
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      491,
+      970,
+      1001
+    ]
+  },
+  "into": {
+    "Music_Genres_and_Trends.txt": [
+      39,
+      751
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      971
+    ]
+  },
+  "evolut": {
+    "Music_Genres_and_Trends.txt": [
+      41,
+      512
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      440
+    ]
+  },
+  "person": {
+    "Music_Genres_and_Trends.txt": [
+      42,
+      201,
+      225,
+      333
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      106,
+      295,
+      439,
+      629,
+      771,
+      1034
+    ]
+  },
+  "express": {
+    "Music_Genres_and_Trends.txt": [
+      43,
+      248,
+      334,
+      815,
+      963
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      25,
+      610
+    ]
+  },
+  "global": {
+    "Music_Genres_and_Trends.txt": [
+      45,
+      153,
+      175,
+      214,
+      338,
+      370,
+      560,
+      671,
+      795,
+      862,
+      898,
+      923,
+      950
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      9,
+      119,
+      308,
+      353,
+      482,
+      793,
+      877
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      51,
+      149,
+      287,
+      376,
+      442,
+      498,
+      612,
+      725,
+      899,
+      1037,
+      1080
+    ]
+  },
+  "influenc": {
+    "Music_Genres_and_Trends.txt": [
+      46,
+      180,
+      348,
+      490,
+      611,
+      696,
+      855,
+      924
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      239,
+      327,
+      452,
+      579,
+      586,
+      747,
+      876
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      741,
+      1023
+    ]
+  },
+  "one": {
+    "Music_Genres_and_Trends.txt": [
+      47
+    ]
+  },
+  "promin": {
+    "Music_Genres_and_Trends.txt": [
+      48
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      217
+    ]
+  },
+  "from": {
+    "Music_Genres_and_Trends.txt": [
+      57,
+      249,
+      322,
+      369,
+      543
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      558
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      26,
+      159,
+      178,
+      489,
+      822
+    ]
+  },
+  "classic": {
+    "Music_Genres_and_Trends.txt": [
+      58
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      202
+    ]
+  },
+  "jazz": {
+    "Music_Genres_and_Trends.txt": [
+      59
+    ]
+  },
+  "rock": {
+    "Music_Genres_and_Trends.txt": [
+      60
+    ]
+  },
+  "pop": {
+    "Music_Genres_and_Trends.txt": [
+      62
+    ]
+  },
+  "hip": {
+    "Music_Genres_and_Trends.txt": [
+      64,
+      592
+    ]
+  },
+  "hop": {
+    "Music_Genres_and_Trends.txt": [
+      65,
+      593
+    ]
+  },
+  "electron": {
+    "Music_Genres_and_Trends.txt": [
+      66
+    ]
+  },
+  "world": {
+    "Music_Genres_and_Trends.txt": [
+      68
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      7
+    ]
+  },
+  "listen": {
+    "Music_Genres_and_Trends.txt": [
+      70,
+      181,
+      190,
+      726
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      736
+    ]
+  },
+  "have": {
+    "Music_Genres_and_Trends.txt": [
+      71,
+      121,
+      276
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      1,
+      314
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      113
+    ]
+  },
+  "access": {
+    "Music_Genres_and_Trends.txt": [
+      72,
+      154,
+      278,
+      300,
+      668
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      62,
+      117,
+      653
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      616
+    ]
+  },
+  "rich": {
+    "Music_Genres_and_Trends.txt": [
+      75,
+      912
+    ]
+  },
+  "array": {
+    "Music_Genres_and_Trends.txt": [
+      76
+    ]
+  },
+  "style": {
+    "Music_Genres_and_Trends.txt": [
+      78,
+      493,
+      879
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      188,
+      670
+    ]
+  },
+  "each": {
+    "Music_Genres_and_Trends.txt": [
+      79
+    ]
+  },
+  "carri": {
+    "Music_Genres_and_Trends.txt": [
+      81
+    ]
+  },
+  "histor": {
+    "Music_Genres_and_Trends.txt": [
+      83,
+      753
+    ]
+  },
+  "signific": {
+    "Music_Genres_and_Trends.txt": [
+      86
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      359,
+      760
+    ]
+  },
+  "shape": {
+    "Music_Genres_and_Trends.txt": [
+      87,
+      202,
+      415,
+      506,
+      758,
+      822,
+      925
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      245,
+      438,
+      852
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      5,
+      298,
+      732,
+      833
+    ]
+  },
+  "way": {
+    "Music_Genres_and_Trends.txt": [
+      89,
+      223,
+      378,
+      789,
+      927
+    ]
+  },
+  "audienc": {
+    "Music_Genres_and_Trends.txt": [
+      90,
+      162,
+      215,
+      258,
+      383,
+      482,
+      760,
+      778,
+      846,
+      928,
+      955
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      146,
+      252,
+      281,
+      479,
+      499,
+      606,
+      728,
+      900,
+      972,
+      996,
+      1038
+    ]
+  },
+  "experi": {
+    "Music_Genres_and_Trends.txt": [
+      91,
+      216,
+      245,
+      447,
+      786,
+      791,
+      929
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      101,
+      196,
+      297,
+      331,
+      418,
+      628,
+      792,
+      815,
+      1035
+    ]
+  },
+  "interpret": {
+    "Music_Genres_and_Trends.txt": [
+      93
+    ]
+  },
+  "fusion": {
+    "Music_Genres_and_Trends.txt": [
+      96,
+      356
+    ]
+  },
+  "ha": {
+    "Music_Genres_and_Trends.txt": [
+      99,
+      516
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      52
+    ]
+  },
+  "also": {
+    "Music_Genres_and_Trends.txt": [
+      100
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      273,
+      381,
+      522,
+      690,
+      723
+    ]
+  },
+  "gain": {
+    "Music_Genres_and_Trends.txt": [
+      101,
+      496
+    ]
+  },
+  "popular": {
+    "Music_Genres_and_Trends.txt": [
+      102
+    ]
+  },
+  "allow": {
+    "Music_Genres_and_Trends.txt": [
+      103,
+      155,
+      279,
+      835
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      80,
+      485
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      98,
+      219,
+      415,
+      850
+    ]
+  },
+  "artist": {
+    "Music_Genres_and_Trends.txt": [
+      104,
+      137,
+      199,
+      260,
+      366,
+      450,
+      476,
+      537,
+      638,
+      660,
+      680,
+      765,
+      827,
+      844
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      24,
+      47,
+      154,
+      189,
+      231,
+      609,
+      621,
+      892,
+      1029
+    ]
+  },
+  "blend": {
+    "Music_Genres_and_Trends.txt": [
+      106,
+      224,
+      372
+    ]
+  },
+  "tradit": {
+    "Music_Genres_and_Trends.txt": [
+      107,
+      326,
+      371
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      25,
+      453,
+      732
+    ]
+  },
+  "element": {
+    "Music_Genres_and_Trends.txt": [
+      108,
+      365,
+      797
+    ]
+  },
+  "modern": {
+    "Music_Genres_and_Trends.txt": [
+      110,
+      329,
+      508
+    ]
+  },
+  "innov": {
+    "Music_Genres_and_Trends.txt": [
+      111,
+      519,
+      649,
+      699,
+      766,
+      857,
+      959
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      57,
+      287,
+      429,
+      524,
+      667,
+      796,
+      839,
+      863
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      55,
+      205,
+      413,
+      514,
+      651,
+      853,
+      959,
+      1056
+    ]
+  },
+  "creat": {
+    "Music_Genres_and_Trends.txt": [
+      112,
+      139
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      533,
+      671
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      105,
+      184,
+      327,
+      350,
+      747
+    ]
+  },
+  "uniqu": {
+    "Music_Genres_and_Trends.txt": [
+      113
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      185
+    ]
+  },
+  "sound": {
+    "Music_Genres_and_Trends.txt": [
+      114,
+      527
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      104
+    ]
+  },
+  "broaden": {
+    "Music_Genres_and_Trends.txt": [
+      116
+    ]
+  },
+  "possibl": {
+    "Music_Genres_and_Trends.txt": [
+      118
+    ]
+  },
+  "transform": {
+    "Music_Genres_and_Trends.txt": [
+      122
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      5,
+      838
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      312
+    ]
+  },
+  "distribut": {
+    "Music_Genres_and_Trends.txt": [
+      125
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      700
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1009
+    ]
+  },
+  "digit": {
+    "Music_Genres_and_Trends.txt": [
+      128,
+      297,
+      524,
+      632,
+      678,
+      708
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      12,
+      107,
+      155,
+      402,
+      442,
+      554,
+      575,
+      694,
+      743,
+      791,
+      831,
+      856
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      456,
+      1046
+    ]
+  },
+  "audio": {
+    "Music_Genres_and_Trends.txt": [
+      129
+    ]
+  },
+  "workstat": {
+    "Music_Genres_and_Trends.txt": [
+      130
+    ]
+  },
+  "daw": {
+    "Music_Genres_and_Trends.txt": [
+      131
+    ]
+  },
+  "synthes": {
+    "Music_Genres_and_Trends.txt": [
+      132
+    ]
+  },
+  "sampl": {
+    "Music_Genres_and_Trends.txt": [
+      134
+    ]
+  },
+  "tool": {
+    "Music_Genres_and_Trends.txt": [
+      135,
+      324,
+      709
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      53,
+      162,
+      345,
+      411,
+      584,
+      619,
+      710,
+      861,
+      1096
+    ]
+  },
+  "enabl": {
+    "Music_Genres_and_Trends.txt": [
+      136,
+      529,
+      703
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      33,
+      496,
+      710
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      600,
+      809,
+      990
+    ]
+  },
+  "complex": {
+    "Music_Genres_and_Trends.txt": [
+      140,
+      530
+    ]
+  },
+  "composit": {
+    "Music_Genres_and_Trends.txt": [
+      141
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      83,
+      886
+    ]
+  },
+  "precis": {
+    "Music_Genres_and_Trends.txt": [
+      143
+    ]
+  },
+  "onlin": {
+    "Music_Genres_and_Trends.txt": [
+      144,
+      274,
+      292,
+      473
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      422,
+      645
+    ]
+  },
+  "platform": {
+    "Music_Genres_and_Trends.txt": [
+      145,
+      298,
+      469,
+      558,
+      629,
+      783,
+      829,
+      892
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      79,
+      378,
+      465,
+      510
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      88,
+      289,
+      386,
+      471
+    ]
+  },
+  "such": {
+    "Music_Genres_and_Trends.txt": [
+      146,
+      423
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      14,
+      174,
+      310,
+      768
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      89,
+      776
+    ]
+  },
+  "spotifi": {
+    "Music_Genres_and_Trends.txt": [
+      148
+    ]
+  },
+  "youtub": {
+    "Music_Genres_and_Trends.txt": [
+      149,
+      834
+    ]
+  },
+  "soundcloud": {
+    "Music_Genres_and_Trends.txt": [
+      151
+    ]
+  },
+  "independ": {
+    "Music_Genres_and_Trends.txt": [
+      156,
+      536
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      620
+    ]
+  },
+  "musician": {
+    "Music_Genres_and_Trends.txt": [
+      157,
+      320,
+      605,
+      952
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      48,
+      99
+    ]
+  },
+  "share": {
+    "Music_Genres_and_Trends.txt": [
+      159,
+      244,
+      633,
+      688,
+      902
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      432,
+      811
+    ]
+  },
+  "work": {
+    "Music_Genres_and_Trends.txt": [
+      160
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      209,
+      757
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      87,
+      203,
+      279,
+      918
+    ]
+  },
+  "reach": {
+    "Music_Genres_and_Trends.txt": [
+      161,
+      701
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      495,
+      623
+    ]
+  },
+  "receiv": {
+    "Music_Genres_and_Trends.txt": [
+      164
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      420
+    ]
+  },
+  "feedback": {
+    "Music_Genres_and_Trends.txt": [
+      165
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      409,
+      988
+    ]
+  },
+  "democrat": {
+    "Music_Genres_and_Trends.txt": [
+      167
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      728
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      615
+    ]
+  },
+  "creation": {
+    "Music_Genres_and_Trends.txt": [
+      169,
+      451,
+      687
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      451
+    ]
+  },
+  "encourag": {
+    "Music_Genres_and_Trends.txt": [
+      170,
+      312,
+      358,
+      850
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      810
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      433
+    ]
+  },
+  "experiment": {
+    "Music_Genres_and_Trends.txt": [
+      171,
+      852
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      812
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      851
+    ]
+  },
+  "foster": {
+    "Music_Genres_and_Trends.txt": [
+      173,
+      242,
+      386,
+      698,
+      762,
+      880
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      278,
+      427,
+      795
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      412
+    ]
+  },
+  "stream": {
+    "Music_Genres_and_Trends.txt": [
+      178,
+      628,
+      636,
+      780
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      288,
+      984
+    ]
+  },
+  "servic": {
+    "Music_Genres_and_Trends.txt": [
+      179
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      522
+    ]
+  },
+  "behavior": {
+    "Music_Genres_and_Trends.txt": [
+      182,
+      404
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      588
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      729
+    ]
+  },
+  "industri": {
+    "Music_Genres_and_Trends.txt": [
+      184,
+      466,
+      618
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      580,
+      704
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      236,
+      516,
+      640,
+      768
+    ]
+  },
+  "recommend": {
+    "Music_Genres_and_Trends.txt": [
+      186
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      245,
+      292,
+      475,
+      730
+    ]
+  },
+  "algorithm": {
+    "Music_Genres_and_Trends.txt": [
+      187
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      72,
+      173,
+      458,
+      663,
+      794,
+      926
+    ]
+  },
+  "analyz": {
+    "Music_Genres_and_Trends.txt": [
+      188
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      73,
+      459,
+      758
+    ]
+  },
+  "prefer": {
+    "Music_Genres_and_Trends.txt": [
+      189
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      147,
+      282,
+      461,
+      997
+    ]
+  },
+  "histori": {
+    "Music_Genres_and_Trends.txt": [
+      191
+    ]
+  },
+  "engag": {
+    "Music_Genres_and_Trends.txt": [
+      193,
+      480,
+      684,
+      739,
+      779,
+      842,
+      931
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      83,
+      414,
+      737,
+      848
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      253,
+      340,
+      437,
+      482,
+      571,
+      739,
+      773,
+      819,
+      973
+    ]
+  },
+  "suggest": {
+    "Music_Genres_and_Trends.txt": [
+      195
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      138,
+      259,
+      421,
+      869
+    ]
+  },
+  "new": {
+    "Music_Genres_and_Trends.txt": [
+      196,
+      788
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      534,
+      672
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      21,
+      103,
+      194,
+      748
+    ]
+  },
+  "song": {
+    "Music_Genres_and_Trends.txt": [
+      197,
+      589
+    ]
+  },
+  "pattern": {
+    "Music_Genres_and_Trends.txt": [
+      205
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      74,
+      186,
+      483,
+      744,
+      875
+    ]
+  },
+  "exposur": {
+    "Music_Genres_and_Trends.txt": [
+      208,
+      344,
+      873
+    ]
+  },
+  "emerg": {
+    "Music_Genres_and_Trends.txt": [
+      210,
+      319
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      2,
+      19,
+      386
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      774,
+      977
+    ]
+  },
+  "talent": {
+    "Music_Genres_and_Trends.txt": [
+      213
+    ]
+  },
+  "curat": {
+    "Music_Genres_and_Trends.txt": [
+      220
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      675
+    ]
+  },
+  "data": {
+    "Music_Genres_and_Trends.txt": [
+      221
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      655,
+      688,
+      712
+    ]
+  },
+  "driven": {
+    "Music_Genres_and_Trends.txt": [
+      222
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      55
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      315,
+      967
+    ]
+  },
+  "tast": {
+    "Music_Genres_and_Trends.txt": [
+      226
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      634
+    ]
+  },
+  "wider": {
+    "Music_Genres_and_Trends.txt": [
+      228
+    ]
+  },
+  "live": {
+    "Music_Genres_and_Trends.txt": [
+      230,
+      255,
+      767
+    ]
+  },
+  "perform": {
+    "Music_Genres_and_Trends.txt": [
+      231,
+      495,
+      770
+    ]
+  },
+  "concert": {
+    "Music_Genres_and_Trends.txt": [
+      232,
+      272,
+      781
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      826
+    ]
+  },
+  "festiv": {
+    "Music_Genres_and_Trends.txt": [
+      234,
+      254,
+      889
+    ]
+  },
+  "remain": {
+    "Music_Genres_and_Trends.txt": [
+      235
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      128,
+      358,
+      785
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      908
+    ]
+  },
+  "central": {
+    "Music_Genres_and_Trends.txt": [
+      236
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      393,
+      528,
+      733
+    ]
+  },
+  "event": {
+    "Music_Genres_and_Trends.txt": [
+      241,
+      275,
+      479
+    ]
+  },
+  "commun": {
+    "Music_Genres_and_Trends.txt": [
+      243,
+      825
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      413,
+      423,
+      649,
+      705,
+      809,
+      847
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      457
+    ]
+  },
+  "small": {
+    "Music_Genres_and_Trends.txt": [
+      250
+    ]
+  },
+  "venu": {
+    "Music_Genres_and_Trends.txt": [
+      251
+    ]
+  },
+  "intern": {
+    "Music_Genres_and_Trends.txt": [
+      253,
+      352
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      344,
+      491,
+      805
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      624
+    ]
+  },
+  "connect": {
+    "Music_Genres_and_Trends.txt": [
+      257,
+      793
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      837
+    ]
+  },
+  "promot": {
+    "Music_Genres_and_Trends.txt": [
+      261,
+      475,
+      665,
+      868
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      444,
+      736,
+      820
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      463
+    ]
+  },
+  "exchang": {
+    "Music_Genres_and_Trends.txt": [
+      264,
+      360,
+      385
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      372,
+      475
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      603
+    ]
+  },
+  "appreci": {
+    "Music_Genres_and_Trends.txt": [
+      266,
+      721,
+      763,
+      882
+    ]
+  },
+  "artistri": {
+    "Music_Genres_and_Trends.txt": [
+      268
+    ]
+  },
+  "addit": {
+    "Music_Genres_and_Trends.txt": [
+      270
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      343
+    ]
+  },
+  "virtual": {
+    "Music_Genres_and_Trends.txt": [
+      271,
+      769
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      778,
+      825
+    ]
+  },
+  "expand": {
+    "Music_Genres_and_Trends.txt": [
+      277,
+      700
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      680
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      216
+    ]
+  },
+  "particip": {
+    "Music_Genres_and_Trends.txt": [
+      280,
+      854
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      143,
+      194,
+      236,
+      297,
+      397,
+      436,
+      538,
+      658
+    ]
+  },
+  "regardless": {
+    "Music_Genres_and_Trends.txt": [
+      281
+    ]
+  },
+  "geograph": {
+    "Music_Genres_and_Trends.txt": [
+      283
+    ]
+  },
+  "locat": {
+    "Music_Genres_and_Trends.txt": [
+      284,
+      552
+    ]
+  },
+  "educ": {
+    "Music_Genres_and_Trends.txt": [
+      286,
+      310,
+      729,
+      887,
+      941,
+      953
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      388,
+      625
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      378,
+      431,
+      756
+    ]
+  },
+  "continu": {
+    "Music_Genres_and_Trends.txt": [
+      287
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      868
+    ]
+  },
+  "evolv": {
+    "Music_Genres_and_Trends.txt": [
+      289,
+      575,
+      646,
+      811,
+      915
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      257,
+      830
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      561,
+      1102
+    ]
+  },
+  "tutori": {
+    "Music_Genres_and_Trends.txt": [
+      293
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      647
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      396
+    ]
+  },
+  "interact": {
+    "Music_Genres_and_Trends.txt": [
+      294,
+      782
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      372,
+      395,
+      797,
+      813,
+      983
+    ]
+  },
+  "app": {
+    "Music_Genres_and_Trends.txt": [
+      295
+    ]
+  },
+  "resourc": {
+    "Music_Genres_and_Trends.txt": [
+      301
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      651,
+      722
+    ]
+  },
+  "learn": {
+    "Music_Genres_and_Trends.txt": [
+      303
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      126,
+      172,
+      389,
+      447
+    ]
+  },
+  "instrument": {
+    "Music_Genres_and_Trends.txt": [
+      304,
+      374
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      479
+    ]
+  },
+  "vocal": {
+    "Music_Genres_and_Trends.txt": [
+      305
+    ]
+  },
+  "theori": {
+    "Music_Genres_and_Trends.txt": [
+      309
+    ]
+  },
+  "program": {
+    "Music_Genres_and_Trends.txt": [
+      311,
+      888
+    ]
+  },
+  "skill": {
+    "Music_Genres_and_Trends.txt": [
+      313
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      337,
+      391
+    ]
+  },
+  "develop": {
+    "Music_Genres_and_Trends.txt": [
+      314,
+      572
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      435,
+      670,
+      726,
+      801,
+      808
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      392,
+      955
+    ]
+  },
+  "literaci": {
+    "Music_Genres_and_Trends.txt": [
+      318,
+      742
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      333,
+      627
+    ]
+  },
+  "benefit": {
+    "Music_Genres_and_Trends.txt": [
+      321
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      557,
+      781
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      158,
+      488
+    ]
+  },
+  "integr": {
+    "Music_Genres_and_Trends.txt": [
+      325,
+      694,
+      802,
+      935
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      480,
+      566,
+      778,
+      859
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      366,
+      636,
+      715,
+      808,
+      944
+    ]
+  },
+  "knowledg": {
+    "Music_Genres_and_Trends.txt": [
+      327
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      431,
+      654,
+      814
+    ]
+  },
+  "enhanc": {
+    "Music_Genres_and_Trends.txt": [
+      332,
+      434,
+      559,
+      723,
+      803
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      16,
+      181,
+      270,
+      339,
+      446,
+      519,
+      770,
+      786
+    ]
+  },
+  "profession": {
+    "Music_Genres_and_Trends.txt": [
+      336,
+      540
+    ]
+  },
+  "growth": {
+    "Music_Genres_and_Trends.txt": [
+      337
+    ]
+  },
+  "affect": {
+    "Music_Genres_and_Trends.txt": [
+      339,
+      399,
+      634
+    ]
+  },
+  "increas": {
+    "Music_Genres_and_Trends.txt": [
+      343
+    ]
+  },
+  "cross": {
+    "Music_Genres_and_Trends.txt": [
+      349,
+      704,
+      884
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      339,
+      821
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      601
+    ]
+  },
+  "collabor": {
+    "Music_Genres_and_Trends.txt": [
+      351,
+      550,
+      673,
+      697,
+      956
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      428,
+      794,
+      816
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      40,
+      208,
+      565,
+      613,
+      842,
+      953,
+      1083
+    ]
+  },
+  "video": {
+    "Music_Genres_and_Trends.txt": [
+      354
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      34
+    ]
+  },
+  "project": {
+    "Music_Genres_and_Trends.txt": [
+      357
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      426,
+      686,
+      804
+    ]
+  },
+  "idea": {
+    "Music_Genres_and_Trends.txt": [
+      362,
+      689
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      868
+    ]
+  },
+  "stylist": {
+    "Music_Genres_and_Trends.txt": [
+      364
+    ]
+  },
+  "draw": {
+    "Music_Genres_and_Trends.txt": [
+      367
+    ]
+  },
+  "inspir": {
+    "Music_Genres_and_Trends.txt": [
+      368
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      129
+    ]
+  },
+  "rhythm": {
+    "Music_Genres_and_Trends.txt": [
+      373,
+      410,
+      734
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      79
+    ]
+  },
+  "melodi": {
+    "Music_Genres_and_Trends.txt": [
+      376,
+      411
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      76,
+      142
+    ]
+  },
+  "appeal": {
+    "Music_Genres_and_Trends.txt": [
+      380
+    ]
+  },
+  "broad": {
+    "Music_Genres_and_Trends.txt": [
+      382
+    ]
+  },
+  "inclus": {
+    "Music_Genres_and_Trends.txt": [
+      389,
+      869
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      59,
+      826
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      648,
+      960,
+      1076
+    ]
+  },
+  "practic": {
+    "Music_Genres_and_Trends.txt": [
+      393
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      173,
+      374,
+      641,
+      866
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      704
+    ]
+  },
+  "psycholog": {
+    "Music_Genres_and_Trends.txt": [
+      395
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      609
+    ]
+  },
+  "examin": {
+    "Music_Genres_and_Trends.txt": [
+      396
+    ]
+  },
+  "how": {
+    "Music_Genres_and_Trends.txt": [
+      397
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      13,
+      364,
+      509,
+      708,
+      914
+    ]
+  },
+  "cognit": {
+    "Music_Genres_and_Trends.txt": [
+      401
+    ]
+  },
+  "studi": {
+    "Music_Genres_and_Trends.txt": [
+      405,
+      748
+    ]
+  },
+  "highlight": {
+    "Music_Genres_and_Trends.txt": [
+      406,
+      771
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      346
+    ]
+  },
+  "role": {
+    "Music_Genres_and_Trends.txt": [
+      408,
+      463
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      394
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      313,
+      653,
+      831
+    ]
+  },
+  "harmoni": {
+    "Music_Genres_and_Trends.txt": [
+      413,
+      733
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      77
+    ]
+  },
+  "mood": {
+    "Music_Genres_and_Trends.txt": [
+      416
+    ]
+  },
+  "memori": {
+    "Music_Genres_and_Trends.txt": [
+      417
+    ]
+  },
+  "cohes": {
+    "Music_Genres_and_Trends.txt": [
+      420
+    ]
+  },
+  "therapeut": {
+    "Music_Genres_and_Trends.txt": [
+      421
+    ]
+  },
+  "applic": {
+    "Music_Genres_and_Trends.txt": [
+      422,
+      455
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      163,
+      516,
+      545,
+      678
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      117,
+      267,
+      393
+    ]
+  },
+  "therapi": {
+    "Music_Genres_and_Trends.txt": [
+      426
+    ]
+  },
+  "util": {
+    "Music_Genres_and_Trends.txt": [
+      427
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      711
+    ]
+  },
+  "principl": {
+    "Music_Genres_and_Trends.txt": [
+      429
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      446,
+      637,
+      861
+    ]
+  },
+  "improv": {
+    "Music_Genres_and_Trends.txt": [
+      431
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      424
+    ]
+  },
+  "well": {
+    "Music_Genres_and_Trends.txt": [
+      432
+    ]
+  },
+  "be": {
+    "Music_Genres_and_Trends.txt": [
+      433
+    ]
+  },
+  "focu": {
+    "Music_Genres_and_Trends.txt": [
+      435
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      788
+    ]
+  },
+  "support": {
+    "Music_Genres_and_Trends.txt": [
+      437,
+      713
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      511
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      148,
+      346,
+      388,
+      512,
+      583,
+      891,
+      1028
+    ]
+  },
+  "regul": {
+    "Music_Genres_and_Trends.txt": [
+      439
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      276,
+      845
+    ]
+  },
+  "understand": {
+    "Music_Genres_and_Trends.txt": [
+      440,
+      730,
+      872
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      131,
+      288,
+      607,
+      635,
+      823
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      707,
+      995
+    ]
+  },
+  "impact": {
+    "Music_Genres_and_Trends.txt": [
+      442,
+      757,
+      805
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      250,
+      407,
+      784
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      592,
+      724
+    ]
+  },
+  "inform": {
+    "Music_Genres_and_Trends.txt": [
+      448,
+      759
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      142,
+      384
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1002
+    ]
+  },
+  "both": {
+    "Music_Genres_and_Trends.txt": [
+      449
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      102
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      128,
+      818
+    ]
+  },
+  "health": {
+    "Music_Genres_and_Trends.txt": [
+      453
+    ]
+  },
+  "relat": {
+    "Music_Genres_and_Trends.txt": [
+      454
+    ]
+  },
+  "market": {
+    "Music_Genres_and_Trends.txt": [
+      457,
+      488
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      120,
+      132,
+      146,
+      281,
+      362,
+      584,
+      602,
+      608,
+      643
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      264,
+      454,
+      507,
+      625,
+      754,
+      1005
+    ]
+  },
+  "brand": {
+    "Music_Genres_and_Trends.txt": [
+      459
+    ]
+  },
+  "play": {
+    "Music_Genres_and_Trends.txt": [
+      460
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      391
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      310,
+      828
+    ]
+  },
+  "essenti": {
+    "Music_Genres_and_Trends.txt": [
+      462
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      140,
+      294,
+      617
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      929
+    ]
+  },
+  "media": {
+    "Music_Genres_and_Trends.txt": [
+      468,
+      819,
+      891
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      416
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      235,
+      470,
+      982,
+      1047
+    ]
+  },
+  "target": {
+    "Music_Genres_and_Trends.txt": [
+      470
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      478
+    ]
+  },
+  "advertis": {
+    "Music_Genres_and_Trends.txt": [
+      471
+    ]
+  },
+  "campaign": {
+    "Music_Genres_and_Trends.txt": [
+      474
+    ]
+  },
+  "album": {
+    "Music_Genres_and_Trends.txt": [
+      477
+    ]
+  },
+  "metric": {
+    "Music_Genres_and_Trends.txt": [
+      481
+    ]
+  },
+  "demograph": {
+    "Music_Genres_and_Trends.txt": [
+      483
+    ]
+  },
+  "analysi": {
+    "Music_Genres_and_Trends.txt": [
+      486,
+      727
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      611
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      243
+    ]
+  },
+  "guid": {
+    "Music_Genres_and_Trends.txt": [
+      487
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      274
+    ]
+  },
+  "strategi": {
+    "Music_Genres_and_Trends.txt": [
+      489,
+      505
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      615
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      265,
+      468,
+      1006
+    ]
+  },
+  "which": {
+    "Music_Genres_and_Trends.txt": [
+      491
+    ]
+  },
+  "visibl": {
+    "Music_Genres_and_Trends.txt": [
+      497,
+      828
+    ]
+  },
+  "interplay": {
+    "Music_Genres_and_Trends.txt": [
+      499,
+      773
+    ]
+  },
+  "between": {
+    "Music_Genres_and_Trends.txt": [
+      500,
+      843
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      209,
+      544,
+      843,
+      1014,
+      1084
+    ]
+  },
+  "content": {
+    "Music_Genres_and_Trends.txt": [
+      502,
+      692,
+      737
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      225,
+      244,
+      321,
+      450,
+      477,
+      486,
+      630,
+      799,
+      895,
+      974,
+      1008,
+      1072
+    ]
+  },
+  "busi": {
+    "Music_Genres_and_Trends.txt": [
+      504
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      488
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      484
+    ]
+  },
+  "landscap": {
+    "Music_Genres_and_Trends.txt": [
+      510
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      11,
+      623,
+      879
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      836,
+      1103
+    ]
+  },
+  "led": {
+    "Music_Genres_and_Trends.txt": [
+      517
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      650
+    ]
+  },
+  "record": {
+    "Music_Genres_and_Trends.txt": [
+      520,
+      523,
+      542
+    ]
+  },
+  "multitrack": {
+    "Music_Genres_and_Trends.txt": [
+      522
+    ]
+  },
+  "edit": {
+    "Music_Genres_and_Trends.txt": [
+      525
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      170
+    ]
+  },
+  "engin": {
+    "Music_Genres_and_Trends.txt": [
+      528,
+      683
+    ]
+  },
+  "arrang": {
+    "Music_Genres_and_Trends.txt": [
+      531
+    ]
+  },
+  "high": {
+    "Music_Genres_and_Trends.txt": [
+      533
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      112
+    ]
+  },
+  "qualiti": {
+    "Music_Genres_and_Trends.txt": [
+      534
+    ]
+  },
+  "output": {
+    "Music_Genres_and_Trends.txt": [
+      535
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      680
+    ]
+  },
+  "can": {
+    "Music_Genres_and_Trends.txt": [
+      538,
+      661
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      277,
+      593
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      15,
+      137,
+      174,
+      250,
+      511,
+      622,
+      862,
+      882,
+      1067
+    ]
+  },
+  "produc": {
+    "Music_Genres_and_Trends.txt": [
+      539,
+      640,
+      681,
+      691
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      222,
+      679,
+      894,
+      1071
+    ]
+  },
+  "level": {
+    "Music_Genres_and_Trends.txt": [
+      541
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      326,
+      338
+    ]
+  },
+  "home": {
+    "Music_Genres_and_Trends.txt": [
+      544
+    ]
+  },
+  "studio": {
+    "Music_Genres_and_Trends.txt": [
+      545
+    ]
+  },
+  "reduc": {
+    "Music_Genres_and_Trends.txt": [
+      546
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      525
+    ]
+  },
+  "barrier": {
+    "Music_Genres_and_Trends.txt": [
+      547
+    ]
+  },
+  "entri": {
+    "Music_Genres_and_Trends.txt": [
+      549
+    ]
+  },
+  "across": {
+    "Music_Genres_and_Trends.txt": [
+      551,
+      675
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      703
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      515
+    ]
+  },
+  "facilit": {
+    "Music_Genres_and_Trends.txt": [
+      554,
+      710
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      149,
+      352,
+      514
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      611,
+      937
+    ]
+  },
+  "cloud": {
+    "Music_Genres_and_Trends.txt": [
+      556
+    ]
+  },
+  "base": {
+    "Music_Genres_and_Trends.txt": [
+      557
+    ]
+  },
+  "societ": {
+    "Music_Genres_and_Trends.txt": [
+      566,
+      756,
+      947
+    ]
+  },
+  "chang": {
+    "Music_Genres_and_Trends.txt": [
+      567,
+      601
+    ]
+  },
+  "polit": {
+    "Music_Genres_and_Trends.txt": [
+      568
+    ]
+  },
+  "movement": {
+    "Music_Genres_and_Trends.txt": [
+      569,
+      597
+    ]
+  },
+  "often": {
+    "Music_Genres_and_Trends.txt": [
+      574,
+      606
+    ]
+  },
+  "respons": {
+    "Music_Genres_and_Trends.txt": [
+      577
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      296,
+      659,
+      741,
+      865
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      702,
+      821,
+      890,
+      1070
+    ]
+  },
+  "shift": {
+    "Music_Genres_and_Trends.txt": [
+      580
+    ]
+  },
+  "activ": {
+    "Music_Genres_and_Trends.txt": [
+      582
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      98
+    ]
+  },
+  "exampl": {
+    "Music_Genres_and_Trends.txt": [
+      587
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      135,
+      859
+    ]
+  },
+  "protest": {
+    "Music_Genres_and_Trends.txt": [
+      588
+    ]
+  },
+  "consciou": {
+    "Music_Genres_and_Trends.txt": [
+      591
+    ]
+  },
+  "altern": {
+    "Music_Genres_and_Trends.txt": [
+      595
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      23,
+      458,
+      767
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      870
+    ]
+  },
+  "convey": {
+    "Music_Genres_and_Trends.txt": [
+      598
+    ]
+  },
+  "messag": {
+    "Music_Genres_and_Trends.txt": [
+      599
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      467
+    ]
+  },
+  "awar": {
+    "Music_Genres_and_Trends.txt": [
+      602,
+      654,
+      939
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      390
+    ]
+  },
+  "empower": {
+    "Music_Genres_and_Trends.txt": [
+      604
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      450
+    ]
+  },
+  "serv": {
+    "Music_Genres_and_Trends.txt": [
+      607
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      580,
+      934
+    ]
+  },
+  "comment": {
+    "Music_Genres_and_Trends.txt": [
+      610
+    ]
+  },
+  "public": {
+    "Music_Genres_and_Trends.txt": [
+      614
+    ]
+  },
+  "sentiment": {
+    "Music_Genres_and_Trends.txt": [
+      615
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      603
+    ]
+  },
+  "face": {
+    "Music_Genres_and_Trends.txt": [
+      619
+    ]
+  },
+  "challeng": {
+    "Music_Genres_and_Trends.txt": [
+      620,
+      657
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      357,
+      466
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      334,
+      751
+    ]
+  },
+  "intellectu": {
+    "Music_Genres_and_Trends.txt": [
+      622
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      552
+    ]
+  },
+  "properti": {
+    "Music_Genres_and_Trends.txt": [
+      623
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      553
+    ]
+  },
+  "royalti": {
+    "Music_Genres_and_Trends.txt": [
+      624
+    ]
+  },
+  "fair": {
+    "Music_Genres_and_Trends.txt": [
+      626,
+      651
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      718
+    ]
+  },
+  "compens": {
+    "Music_Genres_and_Trends.txt": [
+      627
+    ]
+  },
+  "piraci": {
+    "Music_Genres_and_Trends.txt": [
+      630
+    ]
+  },
+  "revenu": {
+    "Music_Genres_and_Trends.txt": [
+      635
+    ]
+  },
+  "legal": {
+    "Music_Genres_and_Trends.txt": [
+      641
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      289,
+      318
+    ]
+  },
+  "framework": {
+    "Music_Genres_and_Trends.txt": [
+      642
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      255
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      559
+    ]
+  },
+  "copyright": {
+    "Music_Genres_and_Trends.txt": [
+      644
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      555
+    ]
+  },
+  "protect": {
+    "Music_Genres_and_Trends.txt": [
+      645
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      273,
+      396
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      942
+    ]
+  },
+  "balanc": {
+    "Music_Genres_and_Trends.txt": [
+      648
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      779
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      543,
+      958
+    ]
+  },
+  "econom": {
+    "Music_Genres_and_Trends.txt": [
+      652
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      337,
+      537,
+      871
+    ]
+  },
+  "return": {
+    "Music_Genres_and_Trends.txt": [
+      653
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      113
+    ]
+  },
+  "ensur": {
+    "Music_Genres_and_Trends.txt": [
+      658,
+      896
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      65,
+      192,
+      825
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      578,
+      676,
+      717,
+      931
+    ]
+  },
+  "sustain": {
+    "Music_Genres_and_Trends.txt": [
+      662
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      399,
+      790
+    ]
+  },
+  "career": {
+    "Music_Genres_and_Trends.txt": [
+      663
+    ]
+  },
+  "extend": {
+    "Music_Genres_and_Trends.txt": [
+      674
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      541
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      43,
+      452,
+      1049
+    ]
+  },
+  "physic": {
+    "Music_Genres_and_Trends.txt": [
+      676
+    ]
+  },
+  "space": {
+    "Music_Genres_and_Trends.txt": [
+      679
+    ]
+  },
+  "co": {
+    "Music_Genres_and_Trends.txt": [
+      686
+    ]
+  },
+  "explor": {
+    "Music_Genres_and_Trends.txt": [
+      707
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      763
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      109,
+      155,
+      193,
+      434
+    ]
+  },
+  "seamless": {
+    "Music_Genres_and_Trends.txt": [
+      711
+    ]
+  },
+  "teamwork": {
+    "Music_Genres_and_Trends.txt": [
+      712
+    ]
+  },
+  "effici": {
+    "Music_Genres_and_Trends.txt": [
+      716
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      355,
+      766
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      131,
+      226,
+      271,
+      360,
+      493
+    ]
+  },
+  "through": {
+    "Music_Genres_and_Trends.txt": [
+      724
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      161,
+      383,
+      1039
+    ]
+  },
+  "critic": {
+    "Music_Genres_and_Trends.txt": [
+      725,
+      744
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      129,
+      629,
+      787
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      910
+    ]
+  },
+  "structur": {
+    "Music_Genres_and_Trends.txt": [
+      732
+    ]
+  },
+  "lyric": {
+    "Music_Genres_and_Trends.txt": [
+      736
+    ]
+  },
+  "deepen": {
+    "Music_Genres_and_Trends.txt": [
+      738
+    ]
+  },
+  "journal": {
+    "Music_Genres_and_Trends.txt": [
+      745
+    ]
+  },
+  "academ": {
+    "Music_Genres_and_Trends.txt": [
+      747
+    ]
+  },
+  "context": {
+    "Music_Genres_and_Trends.txt": [
+      754
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      292
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      673
+    ]
+  },
+  "immers": {
+    "Music_Genres_and_Trends.txt": [
+      785
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      328,
+      791
+    ]
+  },
+  "fan": {
+    "Music_Genres_and_Trends.txt": [
+      794,
+      824
+    ]
+  },
+  "visual": {
+    "Music_Genres_and_Trends.txt": [
+      796
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      29,
+      156,
+      223,
+      1041
+    ]
+  },
+  "stage": {
+    "Music_Genres_and_Trends.txt": [
+      798
+    ]
+  },
+  "design": {
+    "Music_Genres_and_Trends.txt": [
+      799
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      749
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      166,
+      348,
+      812,
+      964
+    ]
+  },
+  "multimedia": {
+    "Music_Genres_and_Trends.txt": [
+      801
+    ]
+  },
+  "storytel": {
+    "Music_Genres_and_Trends.txt": [
+      808
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      814,
+      878
+    ]
+  },
+  "natur": {
+    "Music_Genres_and_Trends.txt": [
+      812
+    ]
+  },
+  "intersect": {
+    "Music_Genres_and_Trends.txt": [
+      820
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      120,
+      382,
+      501
+    ]
+  },
+  "like": {
+    "Music_Genres_and_Trends.txt": [
+      830
+    ]
+  },
+  "tiktok": {
+    "Music_Genres_and_Trends.txt": [
+      831
+    ]
+  },
+  "instagram": {
+    "Music_Genres_and_Trends.txt": [
+      832
+    ]
+  },
+  "rapid": {
+    "Music_Genres_and_Trends.txt": [
+      836
+    ]
+  },
+  "dissemin": {
+    "Music_Genres_and_Trends.txt": [
+      837
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      815
+    ]
+  },
+  "viral": {
+    "Music_Genres_and_Trends.txt": [
+      838
+    ]
+  },
+  "direct": {
+    "Music_Genres_and_Trends.txt": [
+      841
+    ]
+  },
+  "dynam": {
+    "Music_Genres_and_Trends.txt": [
+      848,
+      910
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      133,
+      644
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      330,
+      746
+    ]
+  },
+  "environ": {
+    "Music_Genres_and_Trends.txt": [
+      849
+    ]
+  },
+  "scale": {
+    "Music_Genres_and_Trends.txt": [
+      863
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      377,
+      857
+    ]
+  },
+  "represent": {
+    "Music_Genres_and_Trends.txt": [
+      870
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      697
+    ]
+  },
+  "differ": {
+    "Music_Genres_and_Trends.txt": [
+      875
+    ]
+  },
+  "empathi": {
+    "Music_Genres_and_Trends.txt": [
+      881
+    ]
+  },
+  "dialogu": {
+    "Music_Genres_and_Trends.txt": [
+      886
+    ]
+  },
+  "amplifi": {
+    "Music_Genres_and_Trends.txt": [
+      893
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      642
+    ]
+  },
+  "voic": {
+    "Music_Genres_and_Trends.txt": [
+      895
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      232
+    ]
+  },
+  "heritag": {
+    "Music_Genres_and_Trends.txt": [
+      900
+    ]
+  },
+  "celebr": {
+    "Music_Genres_and_Trends.txt": [
+      904,
+      961
+    ]
+  },
+  "conclus": {
+    "Music_Genres_and_Trends.txt": [
+      906
+    ],
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      834
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1020
+    ]
+  },
+  "art": {
+    "Music_Genres_and_Trends.txt": [
+      916
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      30,
+      157,
+      398,
+      539,
+      1042
+    ]
+  },
+  "form": {
+    "Music_Genres_and_Trends.txt": [
+      917
+    ]
+  },
+  "valu": {
+    "Music_Genres_and_Trends.txt": [
+      948
+    ]
+  },
+  "interconnected": {
+    "Music_Genres_and_Trends.txt": [
+      951
+    ]
+  },
+  "preserv": {
+    "Music_Genres_and_Trends.txt": [
+      958
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1053
+    ]
+  },
+  "worldwid": {
+    "Music_Genres_and_Trends.txt": [
+      964
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      303,
+      569
+    ]
+  },
+  "cryptocurr": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      0,
+      32,
+      51,
+      99,
+      145,
+      252,
+      260,
+      303,
+      305,
+      350,
+      361,
+      409,
+      451,
+      539,
+      622,
+      631,
+      666,
+      708,
+      753,
+      800,
+      835,
+      867
+    ]
+  },
+  "forc": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      6
+    ]
+  },
+  "financi": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      10,
+      58,
+      97,
+      263,
+      332,
+      403,
+      449,
+      454,
+      478,
+      498,
+      521,
+      544,
+      664,
+      734,
+      878
+    ]
+  },
+  "currenc": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      13,
+      461,
+      578
+    ]
+  },
+  "bitcoin": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      16,
+      316
+    ]
+  },
+  "ethereum": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      17,
+      506
+    ]
+  },
+  "altcoin": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      20
+    ]
+  },
+  "offer": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      21,
+      109,
+      457
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      54,
+      969
+    ]
+  },
+  "decentr": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      22,
+      76,
+      244,
+      445,
+      463,
+      474,
+      515,
+      564,
+      663,
+      677,
+      711,
+      860
+    ]
+  },
+  "bank": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      26,
+      468
+    ]
+  },
+  "system": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      27,
+      404,
+      455,
+      484,
+      552,
+      583,
+      665,
+      758,
+      872
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      37,
+      293,
+      432,
+      678,
+      731
+    ]
+  },
+  "leverag": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      29,
+      687
+    ]
+  },
+  "blockchain": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      30,
+      63,
+      205,
+      425,
+      509,
+      559,
+      636,
+      688,
+      798
+    ]
+  },
+  "secur": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      34,
+      126,
+      150,
+      172,
+      223,
+      356,
+      380,
+      640,
+      846
+    ]
+  },
+  "transpar": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      35,
+      73,
+      447,
+      561,
+      738
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      912
+    ]
+  },
+  "peer": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      37,
+      39,
+      470,
+      472
+    ]
+  },
+  "transact": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      40,
+      67,
+      221,
+      341,
+      462,
+      490
+    ]
+  },
+  "redefin": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      41,
+      870
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      371
+    ]
+  },
+  "concept": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      42
+    ]
+  },
+  "money": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      44,
+      268
+    ]
+  },
+  "ownership": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      45,
+      234,
+      556
+    ]
+  },
+  "trust": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      47,
+      279,
+      377
+    ]
+  },
+  "adopt": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      49,
+      306,
+      328,
+      632,
+      751,
+      844
+    ]
+  },
+  "grown": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      53
+    ]
+  },
+  "rapidli": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      54,
+      829
+    ]
+  },
+  "immut": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      69,
+      562
+    ]
+  },
+  "verifi": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      71
+    ]
+  },
+  "user": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      75,
+      92,
+      165,
+      370,
+      633
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      796
+    ]
+  },
+  "financ": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      77,
+      443,
+      464,
+      792,
+      841
+    ]
+  },
+  "defi": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      78
+    ]
+  },
+  "individu": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      81,
+      486,
+      656,
+      874
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      153,
+      230,
+      406,
+      1054
+    ]
+  },
+  "lend": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      85,
+      473
+    ]
+  },
+  "borrow": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      86
+    ]
+  },
+  "trade": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      88,
+      345
+    ]
+  },
+  "without": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      89,
+      492
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      283,
+      585
+    ]
+  },
+  "intermediari": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      90,
+      493
+    ]
+  },
+  "empow": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      91,
+      655,
+      873
+    ]
+  },
+  "unpreced": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      94
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      856
+    ]
+  },
+  "control": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      95,
+      196
+    ]
+  },
+  "over": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      96,
+      197
+    ]
+  },
+  "invest": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      100
+    ]
+  },
+  "attract": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      101
+    ]
+  },
+  "institut": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      103,
+      735
+    ]
+  },
+  "retail": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      105
+    ]
+  },
+  "investor": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      106,
+      587
+    ]
+  },
+  "asset": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      108,
+      156,
+      199,
+      555,
+      857
+    ]
+  },
+  "potenti": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      110,
+      348,
+      573
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      644,
+      947
+    ]
+  },
+  "portfolio": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      114
+    ]
+  },
+  "diversif": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      115
+    ]
+  },
+  "howev": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      121
+    ]
+  },
+  "volatil": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      122,
+      585
+    ]
+  },
+  "regulatori": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      123,
+      254,
+      291,
+      598
+    ]
+  },
+  "uncertainti": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      124
+    ]
+  },
+  "risk": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      127,
+      134,
+      185,
+      368,
+      613
+    ]
+  },
+  "consider": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      130,
+      851
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      556,
+      930
+    ]
+  },
+  "manag": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      135,
+      153,
+      548,
+      614,
+      639
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      353,
+      689
+    ]
+  },
+  "foundat": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      138
+    ]
+  },
+  "wallet": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      147,
+      158,
+      160,
+      381,
+      638
+    ]
+  },
+  "storag": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      151,
+      180
+    ]
+  },
+  "hardwar": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      157
+    ]
+  },
+  "softwar": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      159
+    ]
+  },
+  "mobil": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      162
+    ]
+  },
+  "friendli": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      166
+    ]
+  },
+  "interfac": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      167
+    ]
+  },
+  "safeguard": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      169
+    ]
+  },
+  "privat": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      170
+    ]
+  },
+  "key": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      171
+    ]
+  },
+  "two": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      176
+    ]
+  },
+  "factor": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      177,
+      326
+    ]
+  },
+  "authent": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      178
+    ]
+  },
+  "cold": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      179
+    ]
+  },
+  "regular": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      182
+    ]
+  },
+  "backup": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      183
+    ]
+  },
+  "mitig": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      184
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      924
+    ]
+  },
+  "associ": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      186
+    ]
+  },
+  "hack": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      188
+    ]
+  },
+  "theft": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      189
+    ]
+  },
+  "loss": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      191
+    ]
+  },
+  "maintain": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      195,
+      322
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      58,
+      436,
+      714
+    ]
+  },
+  "their": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      198
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      229,
+      278,
+      633
+    ]
+  },
+  "mine": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      200
+    ]
+  },
+  "consensu": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      202
+    ]
+  },
+  "mechan": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      203,
+      238
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      359
+    ]
+  },
+  "underpin": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      204
+    ]
+  },
+  "network": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      206,
+      224,
+      253,
+      692,
+      709,
+      725,
+      754
+    ]
+  },
+  "proof": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      207,
+      212,
+      755,
+      770
+    ]
+  },
+  "pow": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      210,
+      225
+    ]
+  },
+  "stake": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      214,
+      233,
+      772
+    ]
+  },
+  "po": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      215,
+      231
+    ]
+  },
+  "model": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      218,
+      774
+    ]
+  },
+  "valid": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      220
+    ]
+  },
+  "reli": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      226
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      238
+    ]
+  },
+  "comput": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      228
+    ]
+  },
+  "power": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      229
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      215,
+      385
+    ]
+  },
+  "emphas": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      232
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      698
+    ]
+  },
+  "energi": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      240,
+      761,
+      765,
+      777
+    ]
+  },
+  "scalabl": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      242
+    ]
+  },
+  "environment": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      247,
+      745,
+      850
+    ]
+  },
+  "oper": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      249
+    ]
+  },
+  "address": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      259
+    ]
+  },
+  "govern": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      261,
+      706
+    ]
+  },
+  "author": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      264,
+      529
+    ]
+  },
+  "consid": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      265
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1058
+    ]
+  },
+  "taxat": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      266
+    ]
+  },
+  "anti": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      267
+    ]
+  },
+  "launder": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      269
+    ]
+  },
+  "aml": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      270
+    ]
+  },
+  "consum": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      272,
+      759
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      460,
+      627,
+      987
+    ]
+  },
+  "measur": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      274
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      423
+    ]
+  },
+  "stabil": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      282,
+      591
+    ]
+  },
+  "excess": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      283
+    ]
+  },
+  "constraint": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      284
+    ]
+  },
+  "may": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      285
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      112
+    ]
+  },
+  "limit": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      286
+    ]
+  },
+  "strateg": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      299,
+      661
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      764
+    ]
+  },
+  "decis": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      300,
+      712
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1004
+    ]
+  },
+  "make": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      301,
+      713
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      645
+    ]
+  },
+  "ecosystem": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      304,
+      590,
+      744
+    ]
+  },
+  "vari": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      307
+    ]
+  },
+  "countri": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      309
+    ]
+  },
+  "el": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      312
+    ]
+  },
+  "salvador": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      313
+    ]
+  },
+  "embrac": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      315
+    ]
+  },
+  "tender": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      319
+    ]
+  },
+  "other": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      321,
+      508
+    ]
+  },
+  "restrict": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      323
+    ]
+  },
+  "ban": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      325
+    ]
+  },
+  "includ": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      329,
+      375
+    ]
+  },
+  "infrastructur": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      331
+    ]
+  },
+  "accept": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      335
+    ]
+  },
+  "condit": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      338,
+      503,
+      606
+    ]
+  },
+  "remitt": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      342
+    ]
+  },
+  "commerc": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      354
+    ]
+  },
+  "cyberattack": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      363
+    ]
+  },
+  "phish": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      364
+    ]
+  },
+  "scam": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      366
+    ]
+  },
+  "pose": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      367
+    ]
+  },
+  "best": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      373
+    ]
+  },
+  "use": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      376
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      190,
+      472,
+      530,
+      719
+    ]
+  },
+  "employ": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      379
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      290
+    ]
+  },
+  "stay": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      383
+    ]
+  },
+  "about": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      385
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      525,
+      693
+    ]
+  },
+  "threat": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      387
+    ]
+  },
+  "confid": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      400
+    ]
+  },
+  "discuss": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      417
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      573,
+      911
+    ]
+  },
+  "discours": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      420
+    ]
+  },
+  "forum": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      421
+    ]
+  },
+  "enthusiast": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      433
+    ]
+  },
+  "fiat": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      460
+    ]
+  },
+  "convent": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      467
+    ]
+  },
+  "programm": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      477,
+      497
+    ]
+  },
+  "payment": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      483
+    ]
+  },
+  "smart": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      494,
+      512
+    ]
+  },
+  "contract": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      495,
+      513
+    ]
+  },
+  "agreement": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      499
+    ]
+  },
+  "execut": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      500
+    ]
+  },
+  "automat": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      501
+    ]
+  },
+  "when": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      502
+    ]
+  },
+  "met": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      505
+    ]
+  },
+  "dapp": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      517
+    ]
+  },
+  "token": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      518,
+      674,
+      714
+    ]
+  },
+  "autom": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      520
+    ]
+  },
+  "depend": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      526
+    ]
+  },
+  "streamlin": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      530
+    ]
+  },
+  "process": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      531
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      214,
+      795,
+      849,
+      980,
+      1030
+    ]
+  },
+  "opportun": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      535
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      749
+    ]
+  },
+  "non": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      543
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      316
+    ]
+  },
+  "suppli": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      546
+    ]
+  },
+  "chain": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      547
+    ]
+  },
+  "verif": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      550
+    ]
+  },
+  "vote": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      551,
+      718
+    ]
+  },
+  "s": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      560
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      96
+    ]
+  },
+  "demonstr": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      570,
+      696
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      12,
+      118,
+      1010,
+      1089
+    ]
+  },
+  "broader": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      572
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      497
+    ]
+  },
+  "ledger": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      576,
+      701
+    ]
+  },
+  "beyond": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      577
+    ]
+  },
+  "price": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      592
+    ]
+  },
+  "fluctuat": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      594
+    ]
+  },
+  "dramat": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      595
+    ]
+  },
+  "due": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      596
+    ]
+  },
+  "news": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      599
+    ]
+  },
+  "macroeconom": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      605
+    ]
+  },
+  "navig": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      619
+    ]
+  },
+  "unpredict": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      621
+    ]
+  },
+  "effect": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      624
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      975
+    ]
+  },
+  "must": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      634
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      560,
+      706,
+      952
+    ]
+  },
+  "cours": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      646
+    ]
+  },
+  "stimul": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      668
+    ]
+  },
+  "entrepreneurship": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      669
+    ]
+  },
+  "protocol": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      673,
+      720
+    ]
+  },
+  "standard": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      675
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      956
+    ]
+  },
+  "function": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      681
+    ]
+  },
+  "usabl": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      683
+    ]
+  },
+  "startup": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      684
+    ]
+  },
+  "game": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      690
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      35,
+      304,
+      347,
+      823,
+      1043
+    ]
+  },
+  "versatil": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      698
+    ]
+  },
+  "holder": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      715
+    ]
+  },
+  "stakehold": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      717
+    ]
+  },
+  "upgrad": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      721
+    ]
+  },
+  "alloc": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      723
+    ]
+  },
+  "approach": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      729
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      56
+    ]
+  },
+  "contrast": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      730
+    ]
+  },
+  "collect": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      740
+    ]
+  },
+  "within": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      742
+    ]
+  },
+  "concern": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      746
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      692
+    ]
+  },
+  "prompt": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      762
+    ]
+  },
+  "hybrid": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      773
+    ]
+  },
+  "renew": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      776
+    ]
+  },
+  "ecolog": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      783
+    ]
+  },
+  "open": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      802
+    ]
+  },
+  "sourc": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      803
+    ]
+  },
+  "hackathon": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      806
+    ]
+  },
+  "acceler": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      817
+    ]
+  },
+  "economi": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      832
+    ]
+  },
+  "repres": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      836
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      668
+    ]
+  },
+  "futur": {
+    "Cryptocurrency_Basics_and_Adoption.txt": [
+      854
+    ],
+    "AI_in_Creativity_and_Entertainment.txt": [
+      834
+    ]
+  },
+  "artifici": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      0
+    ]
+  },
+  "intellig": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1,
+      1086
+    ]
+  },
+  "ai": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      2,
+      36,
+      71,
+      136,
+      160,
+      191,
+      213,
+      240,
+      249,
+      291,
+      309,
+      314,
+      344,
+      384,
+      427,
+      448,
+      473,
+      505,
+      518,
+      533,
+      579,
+      594,
+      599,
+      637,
+      657,
+      677,
+      703,
+      709,
+      720,
+      761,
+      788,
+      793,
+      827,
+      846,
+      860,
+      881,
+      905,
+      915,
+      933,
+      966,
+      989,
+      1021,
+      1048,
+      1069,
+      1088
+    ]
+  },
+  "increasingli": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      4,
+      237
+    ]
+  },
+  "entertain": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      11,
+      301,
+      373,
+      596,
+      646,
+      722,
+      835,
+      1026
+    ]
+  },
+  "imagin": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      18,
+      841,
+      1075
+    ]
+  },
+  "avenu": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      22
+    ]
+  },
+  "filmmak": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      32
+    ]
+  },
+  "becom": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      39,
+      550
+    ]
+  },
+  "partner": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      41,
+      1099
+    ]
+  },
+  "capabl": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      45,
+      1051
+    ]
+  },
+  "creator": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      50,
+      220,
+      275,
+      487,
+      566,
+      705,
+      753,
+      810,
+      949,
+      991,
+      1064
+    ]
+  },
+  "touch": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      61
+    ]
+  },
+  "bridg": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      62
+    ]
+  },
+  "origin": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      82,
+      285,
+      527
+    ]
+  },
+  "remix": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      85,
+      883
+    ]
+  },
+  "exist": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      86
+    ]
+  },
+  "amper": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      91
+    ]
+  },
+  "aiva": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      93
+    ]
+  },
+  "openai": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      95
+    ]
+  },
+  "musenet": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      97
+    ]
+  },
+  "track": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      107,
+      884
+    ]
+  },
+  "been": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      114
+    ]
+  },
+  "unfamiliar": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      115
+    ]
+  },
+  "machin": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      125,
+      171,
+      548
+    ]
+  },
+  "chord": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      139
+    ]
+  },
+  "progress": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      140,
+      407
+    ]
+  },
+  "harmon": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      141,
+      885
+    ]
+  },
+  "even": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      144
+    ]
+  },
+  "predict": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      145,
+      254,
+      481,
+      888
+    ]
+  },
+  "assist": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      164,
+      449,
+      863
+    ]
+  },
+  "illustr": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      167,
+      363,
+      508
+    ]
+  },
+  "photo": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      169
+    ]
+  },
+  "realist": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      176,
+      351
+    ]
+  },
+  "imag": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      177
+    ]
+  },
+  "textual": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      179
+    ]
+  },
+  "descript": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      180
+    ]
+  },
+  "photograph": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      182
+    ]
+  },
+  "aesthet": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      195
+    ]
+  },
+  "color": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      198
+    ]
+  },
+  "palett": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      199
+    ]
+  },
+  "reimagin": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      201
+    ]
+  },
+  "format": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      206
+    ]
+  },
+  "intuit": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      211
+    ]
+  },
+  "boundari": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      218
+    ]
+  },
+  "compel": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      224
+    ]
+  },
+  "retain": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      228
+    ]
+  },
+  "film": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      233,
+      1044
+    ]
+  },
+  "script": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      242,
+      262
+    ]
+  },
+  "optim": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      248,
+      466,
+      804,
+      1031
+    ]
+  },
+  "evalu": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      251
+    ]
+  },
+  "box": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      255
+    ]
+  },
+  "offic": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      256
+    ]
+  },
+  "success": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      257,
+      877
+    ]
+  },
+  "adjust": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      260
+    ]
+  },
+  "onli": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      269
+    ]
+  },
+  "but": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      272,
+      1097
+    ]
+  },
+  "align": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      277,
+      1078
+    ]
+  },
+  "compromis": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      284
+    ]
+  },
+  "moreov": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      286
+    ]
+  },
+  "view": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      296
+    ]
+  },
+  "anoth": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      306
+    ]
+  },
+  "domain": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      307
+    ]
+  },
+  "where": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      308
+    ]
+  },
+  "player": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      317,
+      332
+    ]
+  },
+  "charact": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      318
+    ]
+  },
+  "npc": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      319
+    ]
+  },
+  "procedur": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      320
+    ]
+  },
+  "difficulti": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      325
+    ]
+  },
+  "encount": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      333
+    ]
+  },
+  "tailor": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      335,
+      631
+    ]
+  },
+  "satisfact": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      342
+    ]
+  },
+  "graphic": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      352,
+      805
+    ]
+  },
+  "vast": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      354
+    ]
+  },
+  "dataset": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      355,
+      666
+    ]
+  },
+  "test": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      357
+    ]
+  },
+  "gameplay": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      358
+    ]
+  },
+  "write": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      402
+    ]
+  },
+  "lesson": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      404
+    ]
+  },
+  "learner": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      416
+    ]
+  },
+  "safe": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      419
+    ]
+  },
+  "combin": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      426
+    ]
+  },
+  "disciplin": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      430
+    ]
+  },
+  "materi": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      464
+    ]
+  },
+  "achiev": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      492
+    ]
+  },
+  "rais": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      523,
+      691
+    ]
+  },
+  "question": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      524
+    ]
+  },
+  "authorship": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      526,
+      922
+    ]
+  },
+  "ethic": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      529,
+      558,
+      902,
+      1059
+    ]
+  },
+  "if": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      531
+    ]
+  },
+  "piec": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      536
+    ]
+  },
+  "literatur": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      541
+    ]
+  },
+  "input": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      546
+    ]
+  },
+  "contribut": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      549,
+      762,
+      916
+    ]
+  },
+  "crucial": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      551
+    ]
+  },
+  "law": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      554
+    ]
+  },
+  "accommod": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      563
+    ]
+  },
+  "policymak": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      568,
+      948
+    ]
+  },
+  "defin": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      575
+    ]
+  },
+  "guidelin": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      576
+    ]
+  },
+  "diminish": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      586
+    ]
+  },
+  "profound": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      598
+    ]
+  },
+  "expos": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      605
+    ]
+  },
+  "more": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      647,
+      998
+    ]
+  },
+  "cannot": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      659
+    ]
+  },
+  "overst": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      661
+    ]
+  },
+  "train": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      662
+    ]
+  },
+  "requir": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      664
+    ]
+  },
+  "larg": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      665
+    ]
+  },
+  "variou": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      669
+    ]
+  },
+  "proper": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      674
+    ]
+  },
+  "relev": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      684
+    ]
+  },
+  "sensit": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      687
+    ]
+  },
+  "privaci": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      694
+    ]
+  },
+  "consent": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      695
+    ]
+  },
+  "import": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      700
+    ]
+  },
+  "what": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      733
+    ]
+  },
+  "peopl": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      734
+    ]
+  },
+  "watch": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      735
+    ]
+  },
+  "plan": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      765
+    ]
+  },
+  "realiti": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      779,
+      783
+    ]
+  },
+  "vr": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      780
+    ]
+  },
+  "augment": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      782
+    ]
+  },
+  "ar": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      784
+    ]
+  },
+  "deliv": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      790
+    ]
+  },
+  "real": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      801
+    ]
+  },
+  "time": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      802
+    ]
+  },
+  "render": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      806
+    ]
+  },
+  "pivot": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      830
+    ]
+  },
+  "writer": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      864
+    ]
+  },
+  "plot": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      867
+    ]
+  },
+  "narr": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      871
+    ]
+  },
+  "path": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      872
+    ]
+  },
+  "identifi": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      874
+    ]
+  },
+  "reson": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      897
+    ]
+  },
+  "deploy": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      903
+    ]
+  },
+  "acknowledg": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      919
+    ]
+  },
+  "bia": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      927
+    ]
+  },
+  "rather": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      938
+    ]
+  },
+  "than": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      939
+    ]
+  },
+  "replac": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      941
+    ]
+  },
+  "maxim": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      946
+    ]
+  },
+  "technologist": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      951,
+      1066
+    ]
+  },
+  "center": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      963
+    ]
+  },
+  "furthermor": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      965
+    ]
+  },
+  "analyt": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      968
+    ]
+  },
+  "statist": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      985
+    ]
+  },
+  "organ": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      993
+    ]
+  },
+  "deepli": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      999
+    ]
+  },
+  "symbiot": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1012
+    ]
+  },
+  "relationship": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1013
+    ]
+  },
+  "profoundli": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1022
+    ]
+  },
+  "implic": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1063
+    ]
+  },
+  "har": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1068
+    ]
+  },
+  "mere": {
+    "AI_in_Creativity_and_Entertainment.txt": [
+      1094
+    ]
+  }
+}
